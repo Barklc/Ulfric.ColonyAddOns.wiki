@@ -1,13 +1,22 @@
-Welcome to the Ulfric.ColonyAddOns wiki!
+**Welcome to the Ulfric.ColonyAddOns wiki!** 
+
 Version 1.1.1.0
+
 2 New Mine-able Blocks
+
     Water Source
+
     Raw Marble
+
 1 New Research
+
     Herald - Unlocks stand (1 Level)
+
 1 New Job
+
     Herald - Bugles at sunrise and sunset.  Played at the player so you do not have to be near the Herald to hear it.
 Added the Colonists need to consume water.  Not enough water will cause colonists to die.
+
 Added Configuration file to control features of the mod
      WaterHydrationValue defaults to 10.0f
      AllowDehydration defaults to true
