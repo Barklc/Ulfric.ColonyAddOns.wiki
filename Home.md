@@ -1,7 +1,5 @@
 **Welcome to the Ulfric.ColonyAddOns wiki!** 
 
-Version 1.1.1.0
-
 125 New blocks with 2 New Mine-able Blocks, 3 New Crates and 5 New Workbenches
 
     Water Source
