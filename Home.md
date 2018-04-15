@@ -16,6 +16,7 @@ New Research Items
     Herald - Unlocks Herald Stand (1 Level)
 
 New Jobs
+
     Fletchery - Allows production of arrows and bolts
     AdvancedCarpentry - Production of the new wood blocks added by mod
     AdvancedStoneMasonary - Production of the new stone blocks added by mod
@@ -68,5 +69,5 @@ New Chat Commands
 	/roster jobs - Display all the jobs types in the colony the player issuing the command.
         /ulfric <item> <number> - Puts the specified number of item from this mod in stockpile 
         /ulfric all - Puts one of every item from this mod in stockpile 
-
+        /hydration - Displays the amount of hydration points in your stockpile and how much you need each day for your colony
 
