@@ -1,9 +1,10 @@
 **Welcome to the Ulfric.ColonyAddOns wiki!** 
 
-125 New blocks with 2 New Mine-able Blocks, 3 New Crates and 5 New Workbenches
+125 New blocks with 2 New Mine-able Blocks, 3 New Crates , 5 New Workbenches and Top and bottom slabs for most of the new blocks.
+
+New Blocks that spawn in the world
 
     Water Source
-
     Raw Marble
 
 New Research Items
@@ -57,6 +58,10 @@ Configuration
 Added the ability to update existing items
 
     New textures for Temperate Logs and Leaves and Taiga Logs and Leaves
+    New rotatable horizontal Temperate and Taiga logs
+    Horizontal logs can be crafted in the player inventory and converted to standard logs and back
+    New real grass textures for Temperate, Taiga, Savanna and Rain forest 
+
 
 
 New Chat Commands
