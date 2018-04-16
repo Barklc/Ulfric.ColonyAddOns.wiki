@@ -31,28 +31,33 @@
     Added hand picking berry bushes (thanks to JBurlison/ColonySettlers)
     Added 10 Water Buckets in players stockpile on initial login
     Added the tracking of items crafted and the numbers per player (see /stats Chat Command)
+    Added a Player Pick which when placed in the player inventory and highlighted will allow players to mine resources without removing the block (same as miners) but it takes twice as long and the pick has a limited durability
 
 ## Configuration
 
      Added Configuration file to control features of the mod at the server level
-         AllowDehydration defaults to true
-         HydrationValuePerColonists defaults to 5.0f
+         AllowDehydration Defaults to true and controls the need of colonists to have water and player access to the hydration chat command
+         HydrationValuePerColonists Defaults to 5.0f and represents the amount of hydration each colonists needs each day
 
-         AllowHandPickingBerryBushes defaults to true
-         NumberOfBerriesPerPick defaults to 2;
-         ChanceOfBerriesPerPick defaults to .50f
+         AllowHandPickingBerryBushes Defaults to true and allows players to left click on berry bushes and get berries
+         NumberOfBerriesPerPick Defaults to 2 and sets the number of berries returned with each successful pick
+         ChanceOfBerriesPerPick Defaults to .50f and is the percentage change of getting berries with each pick
 
-         HeraldWarningDistance defaults to 20;
+         HeraldWarningDistance Defaults to 20 and represents the radius around a herald in which he will trumpet the presents of Zombies
 
-         EnableStatisticCollection defaults to true
+         EnableStatisticCollection Defaults to true and controls the player's access to the stats chat command
 
-         EndableTrades defaults to true (thanks to JBurlison/ColonyCommandsMod forked from Scarabol/ColonyCommandsMod)
+         EndableTransfers Defaults to true and controls player's access to the transfer chat command
     
+         EnableMiningWithPick = Defaults to true and controls if the Player Pick will gather resources without destroying the block
+         PlayerPickDuribilityDefault = Defaults to 25 and tells the number of hits before the pick breaks
+         PlayerPickCoolDownMultiplier Defaults to 2 and is used to control the cooldown time (block destruction time multiplied by this) on the player pick
+
     Player controlled configuration settings
 
-        EnableHeraldAnnouncingSunrise defaults to true
-        EnableHeraldAnnouncingSunset defaults to true
-        EnableHeraldWarning defaults to true
+        EnableHeraldAnnouncingSunrise Defaults to true and tells your Heralds to announce sunrise
+        EnableHeraldAnnouncingSunset Defaults to true and tells your Heralds to announce sunset
+        EnableHeraldWarning Defaults to true and tells your Heralds to announce when zombies get within the warning distance of the Herald
 
 
 ## Added the ability to update existing items
@@ -75,4 +80,9 @@
         /ulfric <item> <number> - Puts the specified number of item from this mod in stockpile 
         /ulfric all - Puts one of every item from this mod in stockpile 
         /hydration - Displays the amount of hydration points in your stockpile and how much you need each day for your colony
+        /transfer <playername> - Sends the item(s) in the last inventory slot (8) to player specified
+        /online - Shows the name of all players on the server
+        /herald rally - Toggles if Heralds should announce the proximity of monsters
+        /herald sunrise - Toggles if Heralds should announce the sunrise
+        /herald sunset - Toggles if Heralds should announce the sunset
 
