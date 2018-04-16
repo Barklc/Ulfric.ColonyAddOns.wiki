@@ -36,29 +36,25 @@
 
 ## Configuration
 
-     Added Configuration file to control features of the mod at the server level
-         AllowDehydration Defaults to true and controls the need of colonists to have water and player access to the hydration chat command
-         HydrationValuePerColonists Defaults to 5.0f and represents the amount of hydration each colonists needs each day
+ Added Configuration file to control features of the mod at the server level
 
-         AllowHandPickingBerryBushes Defaults to true and allows players to left click on berry bushes and get berries
-         NumberOfBerriesPerPick Defaults to 2 and sets the number of berries returned with each successful pick
-         ChanceOfBerriesPerPick Defaults to .50f and is the percentage change of getting berries with each pick
+    1. AllowDehydration Defaults to true and controls the need of colonists to have water and player access to the hydration chat command
+    2. HydrationValuePerColonists Defaults to 5.0f and represents the amount of hydration each colonists needs each day
+    3. AllowHandPickingBerryBushes Defaults to true and allows players to left click on berry bushes and get berries
+    4. NumberOfBerriesPerPick Defaults to 2 and sets the number of berries returned with each successful pick
+    5. ChanceOfBerriesPerPick Defaults to .50f and is the percentage change of getting berries with each pick
+    6. HeraldWarningDistance Defaults to 20 and represents the radius around a herald in which he will trumpet the presents of Zombies
+    7. EnableStatisticCollection Defaults to true and controls the player's access to the stats chat command
+    8. EndableTransfers Defaults to true and controls player's access to the transfer chat command
+    9. EnableMiningWithPick = Defaults to true and controls if the Player Pick will gather resources without destroying the block
+    10. PlayerPickDuribilityDefault = Defaults to 25 and tells the number of hits before the pick breaks
+    11. PlayerPickCoolDownMultiplier Defaults to 2 and is used to control the cooldown time (block destruction time multiplied by this) on the player pick
 
-         HeraldWarningDistance Defaults to 20 and represents the radius around a herald in which he will trumpet the presents of Zombies
+ Player controlled configuration settings
 
-         EnableStatisticCollection Defaults to true and controls the player's access to the stats chat command
-
-         EndableTransfers Defaults to true and controls player's access to the transfer chat command
-    
-         EnableMiningWithPick = Defaults to true and controls if the Player Pick will gather resources without destroying the block
-         PlayerPickDuribilityDefault = Defaults to 25 and tells the number of hits before the pick breaks
-         PlayerPickCoolDownMultiplier Defaults to 2 and is used to control the cooldown time (block destruction time multiplied by this) on the player pick
-
-    Player controlled configuration settings
-
-        EnableHeraldAnnouncingSunrise Defaults to true and tells your Heralds to announce sunrise
-        EnableHeraldAnnouncingSunset Defaults to true and tells your Heralds to announce sunset
-        EnableHeraldWarning Defaults to true and tells your Heralds to announce when zombies get within the warning distance of the Herald
+    1. EnableHeraldAnnouncingSunrise Defaults to true and tells your Heralds to announce sunrise
+    2. EnableHeraldAnnouncingSunset Defaults to true and tells your Heralds to announce sunset
+    3. EnableHeraldWarning Defaults to true and tells your Heralds to announce when zombies get within the warning distance of the Herald
 
 
 ## Added the ability to update existing items
