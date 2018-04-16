@@ -21,11 +21,12 @@
     Fletchery - Allows production of arrows and bolts
     AdvancedCarpentry - Production of the new wood blocks added by mod
     AdvancedStoneMasonary - Production of the new stone blocks added by mod
-    AdvancedAgriculture - Production of fertilizer and decoration blocks with plants 
+    AdvancedAgriculture - Production of fertilized blocks and decoration blocks with plants 
     Herald - Bugles at sunrise and sunset.  Played at the player so you do not have to be near the Herald to hear it.
 
 ## New Game Mechanics
 
+    Added fertilized value to blocks that allow greater yields from the farmers.
     Added new mineable blocks to terrain generator for new worlds
     Added the Colonists need to consume water.  Not enough water will cause colonists to die.
     Added hand picking berry bushes (thanks to JBurlison/ColonySettlers)
