@@ -1,7 +1,7 @@
 # New Blocks Added
-  Here are proof sheets of the images
-    [https://steamcommunity.com/sharedfiles/filedetails/?id=1363387611](ColonyAddOns New Block Sheet 1)
-    [https://steamcommunity.com/sharedfiles/filedetails/?id=1363387909](ColonyAddOns New Block Sheet 2) 
+  Here are proof sheets of the images 
+    [ColonyAddOns New Block Sheet 1](https://steamcommunity.com/sharedfiles/filedetails/?id=1363387611) and 
+    [ColonyAddOns New Block Sheet 2](https://steamcommunity.com/sharedfiles/filedetails/?id=1363387909) 
 
 
     Ulfric.ColonyAddOns.Blocks.AdvancedAgricultureWorkbench 
