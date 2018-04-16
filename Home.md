@@ -1,6 +1,6 @@
 # **Welcome to the Ulfric.ColonyAddOns wiki!** 
 
-125 New blocks with 2 New Mine-able Blocks, 3 New Crates , 5 New Workbenches and Top and bottom slabs for most of the new blocks.
+229 New blocks with 2 New Mine-able Blocks, 3 New Crates , 5 New Workbenches and Top and bottom slabs for most of the new blocks.
 
 ## New Blocks that spawn in the world
 
