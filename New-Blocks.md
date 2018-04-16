@@ -134,9 +134,6 @@
     "Ulfric.ColonyAddOns.Blocks.CrateDarkWood"
     "Ulfric.ColonyAddOns.Blocks.CrateMetalBlack"
     "Ulfric.ColonyAddOns.Blocks.HeraldStand"
-
-## Future Blocks
-
     "Ulfric.ColonyAddOns.Blocks.GreyStoneSlab"
     "Ulfric.ColonyAddOns.Blocks.AshySandstoneSlab"
     "Ulfric.ColonyAddOns.Blocks.BlackRottenWoodSlab"
