@@ -1,6 +1,6 @@
 # New Blocks Added
    
-    "Ulfric.ColonyAddOns.Blocks.AdvancedAgricultureWorkbench"
+    ![Ulfric.ColonyAddOns.Blocks.AdvancedAgricultureWorkbench](https://github.com/Barklc/Ulfric.ColonyAddOns/blob/master/Ulfric/ColonyAddOns/textures/albedo/AdvancedAgricultureWorkbenchSides.png) 
     "Ulfric.ColonyAddOns.Blocks.AdvancedStoneMasonryWorkbench"
     "Ulfric.ColonyAddOns.Blocks.AshySandstone"
     "Ulfric.ColonyAddOns.Blocks.BlackDirtGrungyMetal"
