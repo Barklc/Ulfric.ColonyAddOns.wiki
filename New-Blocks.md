@@ -1,5 +1,9 @@
 # New Blocks Added
-   
+  Here are proof sheets of the images
+    [https://steamcommunity.com/sharedfiles/filedetails/?id=1363387611](ColonyAddOns New Block Sheet 1)
+    [https://steamcommunity.com/sharedfiles/filedetails/?id=1363387909](ColonyAddOns New Block Sheet 2) 
+
+
     Ulfric.ColonyAddOns.Blocks.AdvancedAgricultureWorkbench 
     Ulfric.ColonyAddOns.Blocks.AdvancedStoneMasonryWorkbench
     Ulfric.ColonyAddOns.Blocks.AshySandstone
