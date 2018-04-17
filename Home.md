@@ -57,7 +57,7 @@
 * EnableHeraldWarning - Defaults to true and tells your Heralds to announce when zombies get within the warning distance of the Herald
 
 
-## Added the ability to update existing items
+## Updating Existing Items
 
 * New textures for Temperate Logs and Leaves and Taiga Logs and Leaves
 * New rotatable horizontal Temperate and Taiga logs
