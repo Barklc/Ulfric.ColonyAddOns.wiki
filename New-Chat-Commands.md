@@ -6,11 +6,9 @@
 
 * /stats reset - Clears the stats for the player issuing the command.
 
-* /roster all - Display all jobs in the colony of the player issuing the command.  It also displays how many colonists are doing each job.  This list does not include open jobs.
+* /roster all - Display all jobs in the colony of the player issuing the command.  It also displays how many colonists are doing each job.  This list includes open jobs.
 
 * /roster [job] - Display the job and the number of colonists doing it for the player issuing the command.
-
-* /roster jobs - Display all the jobs types open or occupied in the colony of the player issuing the command.
 
 * /ulfric [item] [number] - Puts the specified number of item from this mod in player's stockpile
  
@@ -27,3 +25,7 @@
 * /herald sunrise - Toggles if Heralds should announce the sunrise.
 
 * /herald sunset - Toggles if Heralds should announce the sunset.
+
+* /Lineupset '[job name]' [Position} - This command allows you to set the top five job types for the colony that will be filled when the /lineup command is used.
+
+* /lineup - This command fills all of the job of the job type specified with the /lineupset.  It will start with the job type in the first position and assign any laborers available.  If no laborers are available colonists will be taken from other jobs to fill these.  Then the next job type is done.  This will continue until all 5 job types are fulfilled or no more colonists are available.  This command is very useful when repopulating a wiped out colony.
