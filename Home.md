@@ -33,6 +33,8 @@
 * Added 10 Water Buckets in players stockpile on initial login
 * Added the tracking of items crafted and the numbers per player (see /stats Chat Command)
 * Added a Player Pick which when placed in the player inventory and highlighted will allow players to mine resources without removing the block (same as miners) but it takes twice as long and the pick has a limited durability
+* Herald will now call Militia to his aid then zombies get within 10 squares and are in line of site.
+
 
 ## Configuration
 
@@ -82,4 +84,5 @@
 * /herald rally - Toggles if Heralds should announce the proximity of monsters
 * /herald sunrise - Toggles if Heralds should announce the sunrise
 * /herald sunset - Toggles if Heralds should announce the sunset
-
+* /lineupset '<job name>' <position> - Allows you the set the top 5 job types to be filled when the /lineup command is used
+* /lineup - Causes the jobs type specified by the lineupset command to all be filled.  Colonists will be removed from other jobs to fill these.
