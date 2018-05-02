@@ -7,3 +7,6 @@
 * Added 10 Water Buckets in players stockpile on initial login
 * Added the tracking of items crafted and the numbers per player (see /stats Chat Command)
 * Added a Player Pick which when placed in the player inventory and highlighted will allow players to mine resources without removing the block (same as miners) but it takes twice as long and the pick has a limited durability
+* Added Militia call up by the herald. See Militia Job
+* Taiga Leaves now have a chance of dropping Taiga Saplings
+* Added Apple Saplings and Apple Trees
