@@ -10,3 +10,4 @@
 * Added Militia call up by the herald. See Militia Job
 * Taiga Leaves now have a chance of dropping Taiga Saplings
 * Added Apple Saplings and Apple Trees
+* FineSoil now shows on Construction menu
