@@ -17,6 +17,10 @@
 ## New Fertilized Blocks
 * Ulfric.ColonyAddOns.Blocks.FineSoil
 
+## New Blocks based off base types
+* Horizontal Taiga Logs
+* Horizontal Temperate Logs
+
 ## New Crate Blocks
 * Ulfric.ColonyAddOns.Blocks.CrateDarkWood
 * Ulfric.ColonyAddOns.Blocks.CrateMetalBlack
