@@ -18,8 +18,8 @@
 * Ulfric.ColonyAddOns.Blocks.FineSoil
 
 ## New Blocks based off base types
-* Horizontal Taiga Logs
-* Horizontal Temperate Logs
+* Ulfric.ColonyAddOns.Blocks.LogTemperateHorz
+* Ulfric.ColonyAddOns.Blocks.LogTaigaHorz
 
 ## New Crate Blocks
 * Ulfric.ColonyAddOns.Blocks.CrateDarkWood
