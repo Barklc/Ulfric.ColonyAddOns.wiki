@@ -23,6 +23,8 @@
 * AdvancedStoneMasonary - Production of the new stone blocks added by mod
 * AdvancedAgriculture - Production of fertilized blocks and decoration blocks with plants 
 * Herald - Bugles at sunrise and sunset.  Played at the player so you do not have to be near the Herald to hear it.
+* Militia - Are called by the herald once per day when zombies get close to it.  General colonists become Militia slingers with low distance for 6hr in game.
+* Apple Farmer - This 7x7 area job plants apple trees and then harvests the apples when ready.
 
 ## New Game Mechanics
 
@@ -34,7 +36,8 @@
 * Added the tracking of items crafted and the numbers per player (see /stats Chat Command)
 * Added a Player Pick which when placed in the player inventory and highlighted will allow players to mine resources without removing the block (same as miners) but it takes twice as long and the pick has a limited durability
 * Herald will now call Militia to his aid then zombies get within 10 squares and are in line of site.
-
+* Dark Stone when mined give you Dark Stone instead of Stone Bricks.  These can be made in the Crafters table.
+* Taiga Trees drop Taiga saplings instead of Temperate Saplings
 
 ## Configuration
 
